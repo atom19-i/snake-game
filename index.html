@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Snake</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Classic Snake</h1>
+      <p class="meta">Score: <span id="score">0</span></p>
+      <canvas id="board" width="400" height="400" aria-label="Snake game board"></canvas>
+      <p id="status" class="status">Use Arrow keys or WASD to move.</p>
+
+      <div class="controls" aria-label="On-screen controls">
+        <button data-dir="up" aria-label="Move up">↑</button>
+        <div>
+          <button data-dir="left" aria-label="Move left">←</button>
+          <button data-dir="down" aria-label="Move down">↓</button>
+          <button data-dir="right" aria-label="Move right">→</button>
+        </div>
+      </div>
+
+      <button id="restart" type="button">Restart</button>
+    </main>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
